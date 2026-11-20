@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+<!-- AGENT-MEMORY:BEGIN -->
+- Keep the FreshKart prototype on TanStack Start file-based routes; place shared screens and domain/API mock services in dedicated component and library modules to keep future REST replacement independent.
+- Keep portal access frontend-only with local mock data; never describe local role gates as production security.
+<!-- AGENT-MEMORY:END -->

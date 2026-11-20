@@ -1,3 +1,4 @@
 - [ ] Build the FreshKart storefront and customer order flow.
 - [ ] Build distinct admin and delivery demo portals.
 - [ ] Verify guest checkout, tracking, and portal flows; run relevant tests and check preview diagnostics.
+- [ ] Keep staff access login-only, with no saved staff profiles.
